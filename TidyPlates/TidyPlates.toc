@@ -1,0 +1,12 @@
+## Interface: 30300
+## Title: Tidy Plates|cFF00FF00 v3.0.63|r
+## Notes: Nameplates. ShaggyAIO repack.
+## Author: Binbwen and Friends, Kader (backport) | repack by Shaggy
+## Version: 3.0.63
+## X-Original-Version: 6.5.0
+## X-RePack: ShaggyAIO 3.0.63
+## SavedVariables: TidyPlatesData, TidyPlatesHubTankCache, TidyPlatesHubDamageCache
+## SavedVariablesPerCharacter: TidyPlatesOptions, TidyPlatesHubTankSavedVariables, TidyPlatesHubDamageSavedVariables
+
+Shaggy_Standalone.lua
+TidyPlates.xml

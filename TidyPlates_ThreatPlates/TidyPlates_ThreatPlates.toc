@@ -1,0 +1,20 @@
+## Interface: 30300
+## Title: Threat Plates|cFF00FF00 v3.0.63|r
+## Notes: Threat Plates theme for Tidy Plates. ShaggyAIO repack: tank colour fix.
+## Author: Suicidal Katt, Kader (backport) | repack by Shaggy
+## Version: 3.0.63
+## X-Original-Version: 5.7
+## X-RePack: ShaggyAIO 3.0.63
+## Dependencies: TidyPlates
+## SavedVariables: ThreatPlatesDB
+
+Shaggy_Standalone.lua
+Libs\embeds.xml
+Locales\locales.xml
+Core.lua
+commands.lua
+Functions.lua
+Shaggy_NoThreatColor.lua
+Widgets.xml
+options.lua
+Styles.xml

@@ -1,0 +1,14 @@
+## Interface: 30300
+## Title: Super Duper Macro|cFF00FF00 v3.0.63|r
+## Notes: Very long macros. ShaggyAIO repack: bug fixes and one-button sequences (/sdm seq).
+## Author: hypehuman | repack by Shaggy
+## Version: 3.0.63
+## X-Original-Version: 1.8.3
+## X-RePack: ShaggyAIO 3.0.63
+## SavedVariables: sdm_version, sdm_listFilters, sdm_iconSize, sdm_mainContents, sdm_macros
+
+Shaggy_Standalone.lua
+SuperDuperMacro.lua
+SuperDuperMacro.xml
+MacroInterpreter.lua
+Shaggy_SDMSequence.lua

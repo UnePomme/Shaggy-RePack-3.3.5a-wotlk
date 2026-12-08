@@ -1,0 +1,18 @@
+## Interface: 30300
+## Title: Prat 3.0|cFF00FF00 v3.0.63|r
+## Notes: Chat window features. ShaggyAIO repack: libraries and high-CPU modules included, Set Focus fix.
+## Author: Sylvanaar | repack by Shaggy
+## Version: 3.0.63
+## X-Original-Version: 3.4.4
+## X-RePack: ShaggyAIO 3.0.63
+## SavedVariables: Prat3DB
+## SavedVariablesPerCharacter: Prat3HighCPUPerCharDB
+
+Shaggy_Standalone.lua
+Libs\includes.xml
+fonts\includes.xml
+addon\includes.xml
+services\includes.xml
+modules\includes.xml
+modules\highcpu.xml
+Shaggy_ChatButtons.lua

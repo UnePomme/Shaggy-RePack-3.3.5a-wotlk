@@ -1,0 +1,26 @@
+## Interface: 30300
+## Title: HealBot|cFF00FF00 v3.0.63|r
+## Notes: Click-to-heal bars. ShaggyAIO repack: Diablo skin and fixes.
+## Author: Strife | repack by Shaggy
+## Version: 3.0.63
+## X-Original-Version: 3.3.5.4
+## X-RePack: ShaggyAIO 3.0.63
+## SavedVariables: HealBot_Globals, Healbot_Config_Skins
+## SavedVariablesPerCharacter: HealBot_Config
+
+Shaggy_Standalone.lua
+embeds.xml
+Locale\HealBot_Localization.en.lua
+Locale\HealBot_Localization.de.lua
+Locale\HealBot_Localization.es.lua
+Locale\HealBot_Localization.fr.lua
+Locale\HealBot_Localization.kr.lua
+Locale\HealBot_Localization.cn.lua
+Locale\HealBot_Localization.tw.lua
+Locale\HealBot_Localization.ru.lua
+HealBot_Comms.xml
+HealBot.xml
+HealBot_Action.xml
+HealBot_Options.xml
+Shaggy_DiabloSkin.lua
+libs\UTF8\utf8.lua
